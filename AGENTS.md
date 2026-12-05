@@ -39,3 +39,7 @@ Agents can draft and organise, inspect public sources and make authorised reposi
 Keep the method documents, templates, programme map, prompts and current retrieval map consistent. Preserve the MIT licence, copyright and historical source bodies. Changes to dimensions, criteria, progression or claims are substantive and require a rationale/change record. Recheck source-dependent mappings after relevant changes.
 
 Check local references/identities and review representative desk cases after documentation changes. Structural checks do not validate evidence truth, authenticate approval, execute a client assessment or establish legal/participant outcomes. Independent calibration, participant review and a real pilot remain pending until actual evidence records them. Report files changed, verification performed, limits and remaining work truthfully.
+
+## Agentic experience
+
+For journey-level evidence about agentic experience, oversight and outcomes, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Use LGIR+S to identify journey-level questions and evidence. Retain separate provenance and scope for maturity findings and product assessments. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
