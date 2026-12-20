@@ -43,3 +43,7 @@ Check local references/identities and review representative desk cases after doc
 ## Agentic experience
 
 For journey-level evidence about agentic experience, oversight and outcomes, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Use LGIR+S to identify journey-level questions and evidence. Retain separate provenance and scope for maturity findings and product assessments. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
+
+## RAG and MCP review package
+
+Use the [retrieval assurance package](AI-AMM-RAG-and-Prompts/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Preserve original source identities, scope, evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.

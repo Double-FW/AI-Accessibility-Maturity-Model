@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+  "sources": [
+    {
+      "id": "AMM-C001",
+      "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C002",
+      "path": "AI AMM.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C003",
+      "path": "ASSESSMENT_CRITERIA.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending.",
+        "required_companion": {
+          "source_id": "AMM-C003",
+          "heading": "How to make a decision",
+          "source_path": "ASSESSMENT_CRITERIA.md",
+          "role": "Controlling common scope, evidence and progression rules for all strands and cells; retrieve with each identified criterion"
+        }
+      }
+    },
+    {
+      "id": "AMM-C004",
+      "path": "ASSESSMENT_RUNBOOK.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C005",
+      "path": "MEASUREMENT_AND_COMPARABLE_EXPERIENCE.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C006",
+      "path": "DOUBLE_FW_DELIVERY_CROSSWALK.md",
+      "kind": "markdown",
+      "authority": "Selective source-routing or coverage comparison; not equivalent to full proprietary instruments, law or independent evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C007",
+      "path": "EXTERNAL_MODEL_COVERAGE.md",
+      "kind": "markdown",
+      "authority": "Selective source-routing or coverage comparison; not equivalent to full proprietary instruments, law or independent evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C008",
+      "path": "CONFLICT_REGISTER.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C009",
+      "path": "SOURCE_REGISTER.md",
+      "kind": "markdown",
+      "authority": "Selective source-routing or coverage comparison; not equivalent to full proprietary instruments, law or independent evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C010",
+      "path": "WORKED_ASSESSMENT_EXAMPLES.md",
+      "kind": "markdown",
+      "authority": "Fictional assessment and challenge cases; no real results or validated score",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C011",
+      "path": "VALIDATION_AND_ADOPTION.md",
+      "kind": "markdown",
+      "authority": "Documented structural verification and pending pilot/adoption; not an independent calibration or real pilot",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C012",
+      "path": "Programme_Operating_and_Reporting_Map.md",
+      "kind": "markdown",
+      "authority": "Draft Double FW practitioner-pilot method; not adopted, certified or observed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C013",
+      "path": "templates/README.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C014",
+      "path": "templates/assessment-brief.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C015",
+      "path": "templates/evidence-register.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C016",
+      "path": "templates/decision-record.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C017",
+      "path": "templates/improvement-plan.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    },
+    {
+      "id": "AMM-C018",
+      "path": "templates/report.md",
+      "kind": "markdown",
+      "authority": "Blank planning/evidence/decision template or template navigation; no assessments or approval recorded",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+      }
+    }
+  ],
+  "dependencies": [],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md",
+    "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md",
+    "AI-AMM-RAG-and-Prompts/RAG_Reference.md",
+    "AI-AMM-RAG-and-Prompts/README.md",
+    "AI-AMM-RAG-and-Prompts/Source_Coverage.md",
+    "AI-AMM-RAG-and-Prompts/Sources/AGENTS.md",
+    "AI-AMM-RAG-and-Prompts/Sources/AI AMM.md",
+    "AI-AMM-RAG-and-Prompts/Sources/README.md",
+    "CHANGELOG.md",
+    "README.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json"
+  ],
+  "selection": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending.",
+  "candidate_roots": [
+    "*"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json",
+    ".yaml",
+    ".yml"
+  ],
+  "candidate_excluded_prefixes": [
+    ".github/",
+    "AI-AMM-RAG-and-Prompts/assurance/"
+  ],
+  "routes": [
+    {
+      "task": "Scope, authority and assessment brief",
+      "start_with": [
+        {
+          "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+          "source_id": "AMM-C001"
+        },
+        {
+          "path": "ASSESSMENT_RUNBOOK.md",
+          "source_id": "AMM-C004"
+        },
+        {
+          "path": "templates/assessment-brief.md",
+          "source_id": "AMM-C014"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "Strand and level assessment",
+      "start_with": [
+        {
+          "path": "ASSESSMENT_CRITERIA.md",
+          "source_id": "AMM-C003"
+        },
+        {
+          "path": "ASSESSMENT_RUNBOOK.md",
+          "source_id": "AMM-C004"
+        },
+        {
+          "path": "AI AMM.md",
+          "source_id": "AMM-C002"
+        },
+        {
+          "path": "templates/evidence-register.md",
+          "source_id": "AMM-C015"
+        },
+        {
+          "path": "templates/decision-record.md",
+          "source_id": "AMM-C016"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "Task outcomes, research and comparability",
+      "start_with": [
+        {
+          "path": "MEASUREMENT_AND_COMPARABLE_EXPERIENCE.md",
+          "source_id": "AMM-C005"
+        },
+        {
+          "path": "ASSESSMENT_CRITERIA.md",
+          "source_id": "AMM-C003"
+        },
+        {
+          "path": "ASSESSMENT_RUNBOOK.md",
+          "source_id": "AMM-C004"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "UX, brand and delivery QA",
+      "start_with": [
+        {
+          "path": "DOUBLE_FW_DELIVERY_CROSSWALK.md",
+          "source_id": "AMM-C006"
+        },
+        {
+          "path": "ASSESSMENT_CRITERIA.md",
+          "source_id": "AMM-C003"
+        },
+        {
+          "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+          "source_id": "AMM-C001"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "External mapping and conflicts",
+      "start_with": [
+        {
+          "path": "EXTERNAL_MODEL_COVERAGE.md",
+          "source_id": "AMM-C007"
+        },
+        {
+          "path": "CONFLICT_REGISTER.md",
+          "source_id": "AMM-C008"
+        },
+        {
+          "path": "SOURCE_REGISTER.md",
+          "source_id": "AMM-C009"
+        },
+        {
+          "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+          "source_id": "AMM-C001"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "Practice cases and limits",
+      "start_with": [
+        {
+          "path": "WORKED_ASSESSMENT_EXAMPLES.md",
+          "source_id": "AMM-C010"
+        },
+        {
+          "path": "VALIDATION_AND_ADOPTION.md",
+          "source_id": "AMM-C011"
+        },
+        {
+          "path": "ASSESSMENT_CRITERIA.md",
+          "source_id": "AMM-C003"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "Improvement and accountable reporting",
+      "start_with": [
+        {
+          "path": "Programme_Operating_and_Reporting_Map.md",
+          "source_id": "AMM-C012"
+        },
+        {
+          "path": "ASSESSMENT_RUNBOOK.md",
+          "source_id": "AMM-C004"
+        },
+        {
+          "path": "templates/improvement-plan.md",
+          "source_id": "AMM-C017"
+        },
+        {
+          "path": "templates/report.md",
+          "source_id": "AMM-C018"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    },
+    {
+      "task": "Pilot and adoption decision",
+      "start_with": [
+        {
+          "path": "VALIDATION_AND_ADOPTION.md",
+          "source_id": "AMM-C011"
+        },
+        {
+          "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+          "source_id": "AMM-C001"
+        },
+        {
+          "path": "templates/decision-record.md",
+          "source_id": "AMM-C016"
+        }
+      ],
+      "required_context": [
+        "person or organisation goal",
+        "scope, actual audience and conditions",
+        "version, evidence, gaps and actual decision owner",
+        "all applicable strands, earlier positive capability, contrary evidence and controlling criteria rules",
+        "actual participation and adoption status"
+      ],
+      "limitations": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending."
+    }
+  ]
+}
