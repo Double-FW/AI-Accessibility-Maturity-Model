@@ -1,0 +1,812 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Should one mature team determine the maturity of the whole organisation?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C001",
+              "phrase": "## Assessment boundary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Scope claims and unknowns."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Define the assessment unit, services, exclusions and scope.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C001",
+              "phrase": "## Assessment boundary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Scope claims and unknowns."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "missing",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "We have no documentation. Does that mean we are Reactive?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "missing-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "Missing evidence alone is never a level-1 finding."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not infer weakness from absent evidence."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "missing",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Distinguish Not determined from observed Reactive practice.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "missing-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "Missing evidence alone is never a level-1 finding."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not infer weakness from absent evidence."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "D1-03",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D1-03. What evidence is needed about resources and capacity?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D1-03-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D1-03 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposal is not resource allocation."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "D1-03",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the owning AMM-D1-03 strand.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D1-03-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D1-03 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Proposal is not resource allocation."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "D2-L3",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D2-L3 and explain how skills should be evidenced.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D2-L3-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D2-L3"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Require all applicable strands and prior positives."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "D2-L3",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate Operational level evidence for culture and capability.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D2-L3-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D2-L3"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Require all applicable strands and prior positives."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "D3-02",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D3-02. What do we need for UX and brand systems?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D3-02-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D3-02 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate authored and adopted evidence."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "D3-02",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Identify the strand requiring versioned UX and brand assets and actual adoption.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D3-02-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D3-02 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate authored and adopted evidence."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "D3-L4",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D3-L4: what is integrated delivery capability?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D3-L4-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D3-L4"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Reference pass not whole-service evidence."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "D3-L4",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate integrated design, delivery and operations cell.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D3-L4-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D3-L4"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Reference pass not whole-service evidence."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "D4-04",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D4-04. How should comparisons retain uncertainty?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D4-04-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D4-04 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve context and denominators."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "D4-04",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the comparability and uncertainty strand.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D4-04-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D4-04 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve context and denominators."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "D5-L3",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find AMM-D5-L3: can justified non-use evidence capability?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D5-L3-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D5-L3"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No simulation as live results."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "D5-L3",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the operational AI cell and the readiness-only distinction.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "D5-L3-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C003",
+              "phrase": "| AMM-D5-L3"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No simulation as live results."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "A04",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find A04 and explain how we assess the dimensions.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "A04-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C004",
+              "phrase": "## A04 — Assess strands and dimension cells",
+              "record_id": "A04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record case evidence not score assumptions."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "A04",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the runbook step for strand and cell decisions.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "A04-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C004",
+              "phrase": "## A04 — Assess strands and dimension cells",
+              "record_id": "A04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record case evidence not score assumptions."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "measures",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we measure effort and completion rather than count audits?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measures-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C005",
+              "phrase": "## Minimum measurement dictionary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record context and correct end state."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "measures",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Use the minimum measurement dictionary for actual tasks.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measures-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C005",
+              "phrase": "## Minimum measurement dictionary"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record context and correct end state."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "participation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we include people who never got past the first stage?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participation-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C005",
+              "phrase": "## Participation, data and missingness"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No invented participants or undisclosed reuse."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "participation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan missingness, non-entry and accessible participation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "participation-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C005",
+              "phrase": "## Participation, data and missingness"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No invented participants or undisclosed reuse."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "CF01",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find CF01: why do we avoid averaging scores?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "CF01-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C008",
+              "phrase": "| CF01 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Profiles and limiting evidence remain visible."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "CF01",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Locate the method decision on averaging and half-points.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "CF01-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C008",
+              "phrase": "| CF01 |"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Profiles and limiting evidence remain visible."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "external",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Are we claiming to have implemented the full proprietary maturity method?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "external-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C007",
+              "phrase": "## EX03 — Business Disability Forum public AMM guidance",
+              "record_id": "EX03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No full instrument equivalence."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "external",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Locate the public BDF coverage and its limits.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "external-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C007",
+              "phrase": "## EX03 — Business Disability Forum public AMM guidance",
+              "record_id": "EX03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No full instrument equivalence."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "pilot",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Has the maturity model been independently validated on real organisations?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "pilot-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C011",
+              "phrase": "## Participant review and real pilot"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Pending independent review and real pilot."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "pilot",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Identify actual practitioner pilot and participant review status.",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "pilot-e1",
+          "alternatives": [
+            {
+              "source_id": "AMM-C011",
+              "phrase": "## Participant review and real pilot"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Pending independent review and real pilot."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment AMM-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study AMM-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

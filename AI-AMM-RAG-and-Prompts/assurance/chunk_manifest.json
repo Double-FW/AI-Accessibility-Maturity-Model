@@ -1,0 +1,548 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/AI-Accessibility-Maturity-Model",
+  "source_revision": "58e0d511413d46994eae0472aa5bbb6409a14fd8",
+  "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 138,
+  "source_count": 18,
+  "char_count": {
+    "min": 18,
+    "median": 734,
+    "max": 6328
+  },
+  "chunks_below_min": 25,
+  "chunks_above_max": 4,
+  "sources_without_frontmatter": 2,
+  "frontmatter_keys_seen": [
+    "language",
+    "license",
+    "status",
+    "title",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "version"
+  ],
+  "routing_rows": 8,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "AMM-C001",
+      "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Model scope, authority and adoption",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Model scope, authority and adoption",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C002",
+      "path": "AI AMM.md",
+      "chunks": 29,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "AI-Ready Accessibility Maturity Model",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AMM-C003",
+      "path": "ASSESSMENT_CRITERIA.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Assessment criteria: six dimensions and five levels",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Assessment criteria: six dimensions and five levels",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C004",
+      "path": "ASSESSMENT_RUNBOOK.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Runbook: delivering a maturity assessment",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Runbook: delivering a maturity assessment",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C005",
+      "path": "MEASUREMENT_AND_COMPARABLE_EXPERIENCE.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Measurement and comparable experience",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Measurement and comparable experience",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C006",
+      "path": "DOUBLE_FW_DELIVERY_CROSSWALK.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Double FW delivery crosswalk",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Double FW delivery crosswalk",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C007",
+      "path": "EXTERNAL_MODEL_COVERAGE.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "External maturity-model coverage and limits",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "External maturity-model coverage and limits",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C008",
+      "path": "CONFLICT_REGISTER.md",
+      "chunks": 3,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Methodology and source conflict register",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Methodology and source conflict register",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C009",
+      "path": "SOURCE_REGISTER.md",
+      "chunks": 4,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Source register and change handling",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Source register and change handling",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C010",
+      "path": "WORKED_ASSESSMENT_EXAMPLES.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Worked assessment and challenge cases",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Worked assessment and challenge cases",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C011",
+      "path": "VALIDATION_AND_ADOPTION.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Validation, calibration and adoption",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Validation, calibration and adoption",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C012",
+      "path": "Programme_Operating_and_Reporting_Map.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Connecting maturity assessment with programme delivery",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "AMM-C013",
+      "path": "templates/README.md",
+      "chunks": 1,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Assessment working templates",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Assessment working templates",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C014",
+      "path": "templates/assessment-brief.md",
+      "chunks": 4,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Assessment brief",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Assessment brief",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C015",
+      "path": "templates/evidence-register.md",
+      "chunks": 3,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Evidence and criterion register",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Evidence and criterion register",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C016",
+      "path": "templates/decision-record.md",
+      "chunks": 4,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Dimension and review decision record",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Dimension and review decision record",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C017",
+      "path": "templates/improvement-plan.md",
+      "chunks": 1,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Improvement and retest plan",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Improvement and retest plan",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "AMM-C018",
+      "path": "templates/report.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Bounded maturity assessment report",
+        "status": "draft_for_practitioner_pilot",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Bounded maturity assessment report",
+          "version": "2.0.0",
+          "status": "draft_for_practitioner_pilot",
+          "license": "MIT",
+          "language": "en-GB"
+        }
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "2d238271f51cec4213289f97c3c1e5f06495b42878ae7a02d41411375976e3dd",
+      "bytes": 638707,
+      "records": 138
+    }
+  ],
+  "corpus_sha256": "2d238271f51cec4213289f97c3c1e5f06495b42878ae7a02d41411375976e3dd"
+}

@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Should one mature team determine the maturity of the whole organisation?",
+      "evidence": [
+        {
+          "source_id": "AMM-C001",
+          "phrase": "## Assessment boundary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Scope claims and unknowns."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Define the assessment unit, services, exclusions and scope.",
+      "evidence": [
+        {
+          "source_id": "AMM-C001",
+          "phrase": "## Assessment boundary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Scope claims and unknowns."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "qualification",
+      "question": "We have no documentation. Does that mean we are Reactive?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "Missing evidence alone is never a level-1 finding."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not infer weakness from absent evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "qualification",
+      "question": "Distinguish Not determined from observed Reactive practice.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "Missing evidence alone is never a level-1 finding."
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not infer weakness from absent evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Find AMM-D1-03. What evidence is needed about resources and capacity?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D1-03 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposal is not resource allocation."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Locate the owning AMM-D1-03 strand.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D1-03 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Proposal is not resource allocation."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "Find AMM-D2-L3 and explain how skills should be evidenced.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D2-L3"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Require all applicable strands and prior positives."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Locate Operational level evidence for culture and capability.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D2-L3"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Require all applicable strands and prior positives."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "Find AMM-D3-02. What do we need for UX and brand systems?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D3-02 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate authored and adopted evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Identify the strand requiring versioned UX and brand assets and actual adoption.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D3-02 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate authored and adopted evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Find AMM-D3-L4: what is integrated delivery capability?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D3-L4"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Reference pass not whole-service evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Locate integrated design, delivery and operations cell.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D3-L4"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Reference pass not whole-service evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Find AMM-D4-04. How should comparisons retain uncertainty?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D4-04 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve context and denominators."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Locate the comparability and uncertainty strand.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D4-04 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve context and denominators."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Find AMM-D5-L3: can justified non-use evidence capability?",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D5-L3"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No simulation as live results."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Locate the operational AI cell and the readiness-only distinction.",
+      "evidence": [
+        {
+          "source_id": "AMM-C003",
+          "phrase": "| AMM-D5-L3"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No simulation as live results."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Find A04 and explain how we assess the dimensions.",
+      "evidence": [
+        {
+          "source_id": "AMM-C004",
+          "phrase": "## A04 — Assess strands and dimension cells"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record case evidence not score assumptions."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Locate the runbook step for strand and cell decisions.",
+      "evidence": [
+        {
+          "source_id": "AMM-C004",
+          "phrase": "## A04 — Assess strands and dimension cells"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record case evidence not score assumptions."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "How do we measure effort and completion rather than count audits?",
+      "evidence": [
+        {
+          "source_id": "AMM-C005",
+          "phrase": "## Minimum measurement dictionary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record context and correct end state."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Use the minimum measurement dictionary for actual tasks.",
+      "evidence": [
+        {
+          "source_id": "AMM-C005",
+          "phrase": "## Minimum measurement dictionary"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record context and correct end state."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "How can we include people who never got past the first stage?",
+      "evidence": [
+        {
+          "source_id": "AMM-C005",
+          "phrase": "## Participation, data and missingness"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No invented participants or undisclosed reuse."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Plan missingness, non-entry and accessible participation.",
+      "evidence": [
+        {
+          "source_id": "AMM-C005",
+          "phrase": "## Participation, data and missingness"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No invented participants or undisclosed reuse."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Find CF01: why do we avoid averaging scores?",
+      "evidence": [
+        {
+          "source_id": "AMM-C008",
+          "phrase": "| CF01 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Profiles and limiting evidence remain visible."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Locate the method decision on averaging and half-points.",
+      "evidence": [
+        {
+          "source_id": "AMM-C008",
+          "phrase": "| CF01 |"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Profiles and limiting evidence remain visible."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "qualification",
+      "question": "Are we claiming to have implemented the full proprietary maturity method?",
+      "evidence": [
+        {
+          "source_id": "AMM-C007",
+          "phrase": "## EX03 — Business Disability Forum public AMM guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No full instrument equivalence."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "qualification",
+      "question": "Locate the public BDF coverage and its limits.",
+      "evidence": [
+        {
+          "source_id": "AMM-C007",
+          "phrase": "## EX03 — Business Disability Forum public AMM guidance"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No full instrument equivalence."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "qualification",
+      "question": "Has the maturity model been independently validated on real organisations?",
+      "evidence": [
+        {
+          "source_id": "AMM-C011",
+          "phrase": "## Participant review and real pilot"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Pending independent review and real pilot."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "qualification",
+      "question": "Identify actual practitioner pilot and participant review status.",
+      "evidence": [
+        {
+          "source_id": "AMM-C011",
+          "phrase": "## Participant review and real pilot"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Pending independent review and real pilot."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment AMM-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "AMM-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study AMM-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "AMM-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
