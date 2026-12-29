@@ -45,11 +45,11 @@ These local AMM-C IDs are distinct from historical S001–S004, local AMM-D crit
 | AMM-C016 | [templates/decision-record.md](../templates/decision-record.md) | `bb81f9802d15f15dc98d7a162fb83e6701c36bb58025dd5bdd1c79cda125c33b` |
 | AMM-C017 | [templates/improvement-plan.md](../templates/improvement-plan.md) | `3b6eb0e211db6355039cdf2c616e75dfb1c1956524b655f94be6152c60b60f60` |
 | AMM-C018 | [templates/report.md](../templates/report.md) | `10eb4b209b4b69ad2107c9e20d95e7d4132fcc9712ae928d56d573591fa4735a` |
-| AMM-C019 | [README.md](../README.md) | `5e3061020a7ffde6baa50383d23ba53b1cd84be8536f5021afd70cc6044b8784` |
-| AMM-C020 | [AGENTS.md](../AGENTS.md) | `1dad142a0f70909db703d4fe4bfb40ace9e53fb35fab5b8a7fef596fd3f18267` |
-| AMM-C021 | [CHANGELOG.md](../CHANGELOG.md) | `799aaa93b98f5abee87b4046b94d61aa1297de3ce33bfefa8a5fd1cdd1c0f9dc` |
+| AMM-C019 | [README.md](../README.md) | `b0cd4722ac1bf9554ac78964248f1fdd6aa3ed3a10eb1ee335da12c1516d1420` |
+| AMM-C020 | [AGENTS.md](../AGENTS.md) | `8821c17c82f7d25be9414f39526996524166b9368d4d78c2eee3b24b57360052` |
+| AMM-C021 | [CHANGELOG.md](../CHANGELOG.md) | `fca7e2a0b10929a8bea1b37034438f6f3feec4595c737bc469f78ff37ab4bc5a` |
 | AMM-C022 | [AI-AMM-RAG-and-Prompts/README.md](README.md) | `b4ec529c975ebaaa2ec2164c89e57b584aff5fd03034631cb4a40feda8653914` |
-| AMM-C023 | [AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md](Programme_Management_Activities_and_Prompts.md) | `4fd95873f61eb847334f0b6135163c851030d69119ceff9191c26e1f93e75731` |
+| AMM-C023 | [AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md](Programme_Management_Activities_and_Prompts.md) | `4c86d06475831d3a16e6763a3e3a18eacd045b72db3b6aec9665db5a873f3e04` |
 | AMM-C024 | [LICENSE](../LICENSE) | `718328364da5d7ba8e2fe2b00e16126f46714ef2d2e9d16b04cf2706d48142f1` |
 
 ## Historical boundary and retrieval checks
@@ -69,3 +69,7 @@ Use the [assurance package](assurance/README.md) as an alternative machine-reada
 ## Phase 2 direct interface
 
 Retrieve the [proposed operating contract](../operating-contract/README.md) by direct reference when exchanging management records. Its schema and synthetic fixture are versioned dependencies, not independent assessment evidence or passages in the review index.
+
+## Phase 3 direct skill route
+
+Retrieve the [assessment workflow skills](../operating-contract/assessment-workflows.md) by direct reference alongside the runbook, prompts, criteria and case contract. This proposed skill route is a pinned dependency, not independent assessment evidence.

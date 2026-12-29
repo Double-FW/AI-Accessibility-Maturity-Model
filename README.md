@@ -88,3 +88,7 @@ Use the [retrieval assurance package](AI-AMM-RAG-and-Prompts/assurance/README.md
 ## Maturity-to-delivery handoffs
 
 Use the [proposed operating contract](operating-contract/README.md) to connect scoped findings to authorised improvement, evaluation and reassessment. Its schema and synthetic example support review, not deployment or scoring.
+
+## Proposed assessment workflow skills
+
+Use the [eight assessment workflow skills](operating-contract/assessment-workflows.md) for scoped prompts, evidence collection, challenge, handoffs, reporting and reassessment. They complement the existing runbook and require actual authority; they are not executable services.

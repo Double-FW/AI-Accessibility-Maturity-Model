@@ -28,3 +28,7 @@
 ## Phase 2 — Proposed operating contract (29 December 2026)
 
 Adds public interoperability guidance, schema and synthetic fixture; preserves scoring, pilot status, human authority and publication boundaries. Structural checks only; actual adoption and independent review remain pending.
+
+## Phase 3 — Proposed assessment workflow skills (29 December 2026)
+
+Adds eight workflow skills aligned with A01–A08 and the common case contract; no changes to criteria, scoring, pilot status or publication.

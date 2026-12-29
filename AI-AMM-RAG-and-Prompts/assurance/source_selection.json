@@ -192,7 +192,8 @@
   "dependencies": [
     "operating-contract/README.md",
     "operating-contract/case.schema.json",
-    "operating-contract/example-case.json"
+    "operating-contract/example-case.json",
+    "operating-contract/assessment-workflows.md"
   ],
   "reviewed_exclusions": [
     "AGENTS.md",
@@ -210,7 +211,8 @@
     "huggingface/export-config.json",
     "operating-contract/README.md",
     "operating-contract/case.schema.json",
-    "operating-contract/example-case.json"
+    "operating-contract/example-case.json",
+    "operating-contract/assessment-workflows.md"
   ],
   "selection": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending.",
   "candidate_roots": [
