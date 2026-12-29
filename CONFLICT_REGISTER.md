@@ -14,7 +14,7 @@ The decisions below are **Double FW method decisions specified for pilot**, not 
 
 | ID | Source/tension | Local decision and rationale | Affected criteria / review trigger |
 | --- | --- | --- | --- |
-| CF01 | EX03 public guidance permits averages in some multi-area assessments and half-points | Keep scoped dimension/strand profiles, contradictions and limiting evidence. No averages or half-points; do not hide material exclusion. | All cells; review if a summary method is proposed |
+| CF01 | EX03 public guidance permits averages in some multi-area assessments and half-points | Keep scoped dimension/strand profiles, contradictions and limiting evidence. Do not average scores or use half-points: averaging can conceal uneven capability and hide material exclusion. | All cells; review if a summary method is proposed |
 | CF02 | A committee discussion might be treated as an unbiased result | Retain provenance, independent challenge, dissent and actual authority; agreement alone is not proof. | AMM-D1-05, AMM-D6-06; review method/source changes |
 | CF03 | Original AI AMM level-5 language associates maturity with predictive AI use | Assess justified adoption, non-use, suspension and retirement; more AI is not greater maturity. Label readiness separately from deployed performance. | AMM-D5-01 through 06; change of AI use/scope |
 | CF04 | Direct participation is most visible in the original highest-level narrative | Meaningful involvement starts with framing. Higher levels show sustained influence and governance continuity, not first participation. | AMM-D1-02, AMM-D2-06, AMM-D4-02; missing influence or changed participation |
