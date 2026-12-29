@@ -45,9 +45,9 @@ These local AMM-C IDs are distinct from historical S001–S004, local AMM-D crit
 | AMM-C016 | [templates/decision-record.md](../templates/decision-record.md) | `bb81f9802d15f15dc98d7a162fb83e6701c36bb58025dd5bdd1c79cda125c33b` |
 | AMM-C017 | [templates/improvement-plan.md](../templates/improvement-plan.md) | `3b6eb0e211db6355039cdf2c616e75dfb1c1956524b655f94be6152c60b60f60` |
 | AMM-C018 | [templates/report.md](../templates/report.md) | `10eb4b209b4b69ad2107c9e20d95e7d4132fcc9712ae928d56d573591fa4735a` |
-| AMM-C019 | [README.md](../README.md) | `b0cd4722ac1bf9554ac78964248f1fdd6aa3ed3a10eb1ee335da12c1516d1420` |
-| AMM-C020 | [AGENTS.md](../AGENTS.md) | `8821c17c82f7d25be9414f39526996524166b9368d4d78c2eee3b24b57360052` |
-| AMM-C021 | [CHANGELOG.md](../CHANGELOG.md) | `fca7e2a0b10929a8bea1b37034438f6f3feec4595c737bc469f78ff37ab4bc5a` |
+| AMM-C019 | [README.md](../README.md) | `c63f2fc7f6f307ba2cd3fcf21d3c4582a6cf23cd3ced11f04dd0e671aa4b9eea` |
+| AMM-C020 | [AGENTS.md](../AGENTS.md) | `9b0fbb506f96e77df3fcc42231758c297ef01581acd923cb4e94226c6f3978f2` |
+| AMM-C021 | [CHANGELOG.md](../CHANGELOG.md) | `4f9d31c9a7f991471b7f2662f48bddf4e1333c923492e425a51942a57b20057e` |
 | AMM-C022 | [AI-AMM-RAG-and-Prompts/README.md](README.md) | `b4ec529c975ebaaa2ec2164c89e57b584aff5fd03034631cb4a40feda8653914` |
 | AMM-C023 | [AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md](Programme_Management_Activities_and_Prompts.md) | `4c86d06475831d3a16e6763a3e3a18eacd045b72db3b6aec9665db5a873f3e04` |
 | AMM-C024 | [LICENSE](../LICENSE) | `718328364da5d7ba8e2fe2b00e16126f46714ef2d2e9d16b04cf2706d48142f1` |
@@ -73,3 +73,7 @@ Retrieve the [proposed operating contract](../operating-contract/README.md) by d
 ## Phase 3 direct skill route
 
 Retrieve the [assessment workflow skills](../operating-contract/assessment-workflows.md) by direct reference alongside the runbook, prompts, criteria and case contract. This proposed skill route is a pinned dependency, not independent assessment evidence.
+
+## Phase 4 assurance dependency
+
+Use [synthetic assessment assurance](../operating-contract/assurance/README.md) for controlled evaluation, not retrieval evidence. Gold expectations and evaluator are pinned direct dependencies excluded from the review index and candidate input.

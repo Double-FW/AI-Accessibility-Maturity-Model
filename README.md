@@ -92,3 +92,7 @@ Use the [proposed operating contract](operating-contract/README.md) to connect s
 ## Proposed assessment workflow skills
 
 Use the [eight assessment workflow skills](operating-contract/assessment-workflows.md) for scoped prompts, evidence collection, challenge, handoffs, reporting and reassessment. They complement the existing runbook and require actual authority; they are not executable services.
+
+## Phase 4 agentic assurance
+
+Use the [synthetic assessment assurance suite](operating-contract/assurance/README.md) to review workflow selection, evidence and authority boundaries. Its offline structured checks do not establish actual model performance, adoption or maturity.
