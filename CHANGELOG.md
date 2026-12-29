@@ -32,3 +32,7 @@ Adds public interoperability guidance, schema and synthetic fixture; preserves s
 ## Phase 3 — Proposed assessment workflow skills (29 December 2026)
 
 Adds eight workflow skills aligned with A01–A08 and the common case contract; no changes to criteria, scoring, pilot status or publication.
+
+## Phase 4 — Agentic assessment assurance (29 December 2026)
+
+Adds 16 synthetic development scenarios, offline structured-response checks and independent-review protocol. No live agent performance, operational adoption or practitioner pilot is claimed.

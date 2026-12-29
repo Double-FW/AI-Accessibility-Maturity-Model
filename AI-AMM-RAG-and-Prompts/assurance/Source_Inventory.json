@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/AI-Accessibility-Maturity-Model",
-  "source_revision": "484d0886d922caa5ced1b458762538d621758389",
+  "source_revision": "c00569a909c64c1feeb07900fa8952c0a588e005",
   "source_count": 18,
   "selection": "Version 2.0.0 is a draft method for practitioner pilot, not a deployed assessment, adopted rule or certification. Preserve the six dimensions, five levels, all 36 AMM-D strands and 30 level cells, and AMM-C source identities. Retrieve the criteria decision rules and runbook alongside any strand or cell; level 1 requires observed reactive practice, missing evidence means Not determined, all applicable strands and earlier positive capability must support a level, and dimensions must not be averaged. Preserve material contradiction, scoped non-use/readiness, actual evidence, participant input, legal limits and human authority. Never count a blank template, fictional example, claimed dashboard, external comparison, or replicated source as independent evidence of capability. Historical four-source snapshot is excluded. Independent calibration, participant review and actual pilot remain pending.",
   "sources": [
@@ -214,7 +214,10 @@
     "operating-contract/README.md": "de226b94e90365561bf31c88a81b10db13f014f4",
     "operating-contract/case.schema.json": "587584a1de33b33d2ec53bba05802f259183feb3",
     "operating-contract/example-case.json": "73104a1bd676641ea3a16d21755c42a43ba05f0d",
-    "operating-contract/assessment-workflows.md": "c7bb409f93ab307444da6b0ccec1d0c67c3c5b75"
+    "operating-contract/assessment-workflows.md": "c7bb409f93ab307444da6b0ccec1d0c67c3c5b75",
+    "operating-contract/assurance/README.md": "dbbaf1e5dcc90c61c00d1d3d18dd1ca1d5f7daca",
+    "operating-contract/assurance/cases.json": "c8d319bab6eaf15c5800e03582d38390adec2e33",
+    "operating-contract/assurance/evaluate.py": "645137ab740e38d3bc18bb0de93acc5b86a306dd"
   },
   "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06"
 }

@@ -59,3 +59,7 @@ Use [the proposed operating contract](operating-contract/README.md) for evidence
 ## Phase 3 workflow skills
 
 Read [assessment workflow skills](operating-contract/assessment-workflows.md) with the existing runbook, prompts and case contract. Return bounded records and explicit blockers; scope evidence and source revisions, require actual decisions, and preserve the criteria. Never treat these proposed skills as runtime permissions.
+
+## Phase 4 assurance
+
+Use [the assessment assurance suite](operating-contract/assurance/README.md) for review-only case evaluation. Keep expected answers out of candidate inputs, retain original responses and require independent semantic, source and action-trace review. Missing/inconclusive is not a pass.
