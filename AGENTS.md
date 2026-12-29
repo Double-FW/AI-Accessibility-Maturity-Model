@@ -63,3 +63,7 @@ Read [assessment workflow skills](operating-contract/assessment-workflows.md) wi
 ## Phase 4 assurance
 
 Use [the assessment assurance suite](operating-contract/assurance/README.md) for review-only case evaluation. Keep expected answers out of candidate inputs, retain original responses and require independent semantic, source and action-trace review. Missing/inconclusive is not a pass.
+
+## Phase 5 integration
+
+Use the [portable skill](skills/assessment-management/SKILL.md), [integration and pilot guide](integration/README.md) and [direct resource manifest](integration/resources.json). For exact resource retrieval select a full Git revision; enforce real host authority and source status. Keep default production retrieval empty. Do not expose evaluation answers, private records or actions through a read-only resource adapter.

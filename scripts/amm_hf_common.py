@@ -41,6 +41,8 @@ def load_config(root=ROOT):
         p = PurePosixPath(path)
         if p.is_absolute() or '..' in p.parts or any(x.startswith('.') for x in p.parts) or p.suffix != '.md':
             raise ValueError('Only approved Markdown source paths may be exported.')
+        if path.startswith(('operating-contract/assurance/', 'AI-AMM-RAG-and-Prompts/assurance/', 'tests/', 'huggingface/', 'scripts/')):
+            raise ValueError('Evaluation, answer keys, setup and code are excluded from publication.')
         if any(path.startswith(prefix) for prefix in HISTORICAL):
             raise ValueError('Historical snapshots and duplicate source copies are excluded.')
     if set(cfg['required_files']) != set(paths + ['LICENSE']):

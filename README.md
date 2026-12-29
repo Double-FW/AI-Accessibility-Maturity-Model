@@ -96,3 +96,7 @@ Use the [eight assessment workflow skills](operating-contract/assessment-workflo
 ## Phase 4 agentic assurance
 
 Use the [synthetic assessment assurance suite](operating-contract/assurance/README.md) to review workflow selection, evidence and authority boundaries. Its offline structured checks do not establish actual model performance, adoption or maturity.
+
+## Phase 5 integration and readiness
+
+Start with the [human and agent integration guide](integration/README.md), [portable assessment skill](skills/assessment-management/SKILL.md) and [direct resource manifest](integration/resources.json). The read-only reference CLI and RAG review package support pinned retrieval; they are not a deployed MCP server or validated practitioner service. See the pilot gates before adoption.
