@@ -1,0 +1,11 @@
+{
+  "contract_version":"1.0.0","case_id":"EXAMPLE-001","revision":1,"record_status":"synthetic",
+  "scope":{"unit":"Fictional service team","journey":"Submit a request","population":"Illustrative only","environment":"Synthetic test","period":"Illustrative baseline"},
+  "purpose":"Demonstrate a proposed handoff without implying actual adoption","accountable_owner":null,
+  "records":[
+    {"id":"F-1","kind":"finding","status":"insufficient_evidence","owner":null,"scope":"Synthetic request journey","description":"Routine layered verification not evidenced","references":[],"links":[],"criteria":["AMM-D3-04"],"limitations":"No real organisational evidence","review_trigger":"When actual evidence is available"},
+    {"id":"I-1","kind":"improvement","status":"proposed","owner":null,"scope":"Synthetic request journey","description":"Plan relevant QA and user-outcome evaluation","references":[],"links":["F-1"],"acceptance_plan":"Agree scope, QA tests, assisted task and evidence limits before delivery","review_trigger":"When receiving owner and capacity confirmed"},
+    {"id":"H-1","kind":"handoff","status":"requested","owner":null,"sender":"Illustrative assessment role","scope":"Synthetic request journey","description":"Request review of proposed improvement","references":[],"links":["F-1","I-1"],"next_action":"Confirm owner, scope and dependencies","review_trigger":"On acknowledgement"},
+    {"id":"E-1","kind":"evaluation","status":"not_assessed","owner":null,"scope":"Synthetic request journey","description":"No change or outcome observed","references":[],"links":["I-1"],"baseline":[],"post_change":[],"method":"To be agreed","limitations":"Fictional example; no actual evidence or maturity claim","review_trigger":"After real evaluation"}
+  ]
+}

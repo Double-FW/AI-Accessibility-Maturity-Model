@@ -24,3 +24,7 @@
 - Preserve the November DF/EX source baseline, original model and all 36 criterion strands and 30 cells; add current pinned public specialist routes.
 - Align evidence lenses, findings/decisions, participation, reporting and assessment-to-implementation handoff; keep the six dimensions and five levels, result interpretation and draft pilot status unchanged.
 - Refresh the current source map and review-only RAG snapshot; keep historical source copies and publication boundaries. No live publication, deployment or new criterion validation.
+
+## Phase 2 — Proposed operating contract (29 December 2026)
+
+Adds public interoperability guidance, schema and synthetic fixture; preserves scoring, pilot status, human authority and publication boundaries. Structural checks only; actual adoption and independent review remain pending.

@@ -84,3 +84,7 @@ For journey-level evidence about agentic experience, oversight and outcomes, use
 ## RAG and MCP review package
 
 Use the [retrieval assurance package](AI-AMM-RAG-and-Prompts/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Preserve original source identities, scope, evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.
+
+## Maturity-to-delivery handoffs
+
+Use the [proposed operating contract](operating-contract/README.md) to connect scoped findings to authorised improvement, evaluation and reassessment. Its schema and synthetic example support review, not deployment or scoring.

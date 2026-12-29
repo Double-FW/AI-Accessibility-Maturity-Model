@@ -1,6 +1,6 @@
 # Retrieval baseline — AI-Accessibility-Maturity-Model
 
-Source pin: `a01d6be872c23c796919bc0b539332decc14fa33`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
+Source pin: `078b85815efa97f9838b711e38336ba5fa1e88f0`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
 
 V1 development top-five chunk-hit: 27/28 (unchanged required floor: 25/28). V2 uses separate mandatory evidence groups. V1 and v2 use the same questions, not independently sampled evaluations.
 
@@ -29,3 +29,5 @@ Phase 1 remediation: clarify the rationale in CF01 and the full name, acronym an
 Observed floors are regression diagnostics, not targets or release criteria. The public challenge set is small. Complete evidence scores reflect initial, incomplete judgements; unjudged passages may be relevant. No model inference, answer generation, actual abstention, runtime permissions, conformance or participant outcomes evaluated. Run python eval_v2.py --json /tmp/rag-eval.json for full per-case rankings and slices.
 
 Environment: Python 3.12 and PyYAML 6.0.3. Existing repository tests run independently; only synthetic fixtures and local preview/export checks, no real publication.
+
+Phase 2: the operating contract and synthetic fixture are direct reference dependencies, not independent retrieval passages. The 147-chunk corpus retains the previous development and challenge metrics exactly.
