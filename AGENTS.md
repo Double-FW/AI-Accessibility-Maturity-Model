@@ -51,3 +51,7 @@ Use the [retrieval assurance package](AI-AMM-RAG-and-Prompts/assurance/README.md
 ## Phase 1 source alignment
 
 Use the [current public specialist routes](DOUBLE_FW_DELIVERY_CROSSWALK.md#phase-1-current-specialist-routes) alongside the pinned historical DF/EX register. Apply the [Phase 1 conflict dispositions](CONFLICT_REGISTER.md#phase-1-alignment-dispositions--29-december-2026) and [assessment-to-implementation handoff](Programme_Operating_and_Reporting_Map.md#phase-1-alignment-assessment-to-implementation-and-reporting). Preserve all existing maturity and source identities, evidence limitations and pilot status. Do not publish non-public links, dependencies or content. Neither source alignment nor retrieval integrity constitutes criterion validation or organisational capability evidence.
+
+## Phase 2 interoperability
+
+Use [the proposed operating contract](operating-contract/README.md) for evidence, findings, decisions, improvements, evaluations and handoffs. Validate local record integrity, then verify authority and actual evidence independently. Preserve all AMM identities and criteria. Never infer approval from a schema-valid record or claim a level from completed work.
