@@ -103,3 +103,7 @@ Replace bracketed inputs with actual authorised context. Request exact source ID
 ## Human review contract
 
 Before use, confirm the decision, scope, actual owners, source version, evidence/data permission and participation. After drafting, inspect claims, contradictions, source coverage, privacy and actual approval. No prompt grants authority to publish, certify, accept risk, spend funds or send communications. Check [validation/adoption status](../VALIDATION_AND_ADOPTION.md); independent calibration, participant review and a real pilot are not completed by generated output.
+
+## Phase 3 skill invocation and handoff
+
+Use the [assessment workflow skills](../operating-contract/assessment-workflows.md) and [common case contract](../operating-contract/README.md) to attach trigger, authority, dependencies, source revision, output record IDs, owner, stopping condition and next handoff to these prompts. Prompts remain human-reviewed; no prompt grants authority.

@@ -55,3 +55,7 @@ Use the [current public specialist routes](DOUBLE_FW_DELIVERY_CROSSWALK.md#phase
 ## Phase 2 interoperability
 
 Use [the proposed operating contract](operating-contract/README.md) for evidence, findings, decisions, improvements, evaluations and handoffs. Validate local record integrity, then verify authority and actual evidence independently. Preserve all AMM identities and criteria. Never infer approval from a schema-valid record or claim a level from completed work.
+
+## Phase 3 workflow skills
+
+Read [assessment workflow skills](operating-contract/assessment-workflows.md) with the existing runbook, prompts and case contract. Return bounded records and explicit blockers; scope evidence and source revisions, require actual decisions, and preserve the criteria. Never treat these proposed skills as runtime permissions.
