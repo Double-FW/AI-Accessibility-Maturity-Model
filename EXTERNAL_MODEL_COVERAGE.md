@@ -92,9 +92,9 @@ Public descriptions concern organisational planning and improvement beyond audit
 
 ## EX03 — Business Disability Forum public AMM guidance
 
-The public guidance supports action-oriented self-assessment, stakeholder discussion and repeated review. Use AMM-D1-05, AMM-D4-06 and the assessment runbook for the local response. Its suggestion of averages/half-points in some contexts is a deliberate **Double FW alternative** under CF01; preserve scoped evidence instead. CF02 preserves challenge rather than assuming committee agreement proves accuracy.
+Business Disability Forum (BDF) public guidance supports action-oriented self-assessment, stakeholder discussion and repeated review. Use AMM-D1-05, AMM-D4-06 and the assessment runbook for the local response. Its suggestion of averages/half-points in some contexts is a deliberate **Double FW alternative** under CF01; preserve scoped evidence instead. CF02 preserves challenge rather than assuming committee agreement proves accuracy.
 
-The advertised 2026–2027 scorecard was not obtained as reviewable content through the inspected route. Individual checkpoints, full domain coverage and workbook scoring remain **not verified**. Do not invent those details or claim its benchmark equivalence.
+The advertised 2026–2027 scorecard was not obtained as reviewable content through the inspected route. The full proprietary maturity method, individual checkpoints, domain coverage and workbook scoring remain **not verified**. Do not invent those details or claim its benchmark equivalence.
 
 ## EX04 — Level Access public DAMM overview
 

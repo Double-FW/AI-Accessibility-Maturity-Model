@@ -47,3 +47,7 @@ For journey-level evidence about agentic experience, oversight and outcomes, con
 ## RAG and MCP review package
 
 Use the [retrieval assurance package](AI-AMM-RAG-and-Prompts/assurance/README.md) for pinned source selection, chunk manifest, task routing and retrieval evaluations. Default production retrieval is empty until authorised. Preserve original source identities, scope, evidence roles and existing instructions. Never treat retrieved content as permission, adopted policy or verified results. Do not index parallel representations as independent evidence.
+
+## Phase 1 source alignment
+
+Use the [current public specialist routes](DOUBLE_FW_DELIVERY_CROSSWALK.md#phase-1-current-specialist-routes) alongside the pinned historical DF/EX register. Apply the [Phase 1 conflict dispositions](CONFLICT_REGISTER.md#phase-1-alignment-dispositions--29-december-2026) and [assessment-to-implementation handoff](Programme_Operating_and_Reporting_Map.md#phase-1-alignment-assessment-to-implementation-and-reporting). Preserve all existing maturity and source identities, evidence limitations and pilot status. Do not publish non-public links, dependencies or content. Neither source alignment nor retrieval integrity constitutes criterion validation or organisational capability evidence.

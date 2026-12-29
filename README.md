@@ -39,7 +39,7 @@ Levels remain **Reactive → Foundational → Operational → Integrated → Tra
 
 ## Delivery and source relationships
 
-The [programme operating/reporting map](Programme_Operating_and_Reporting_Map.md) connects assessment with programme decisions. The wider crosswalk routes to 15 public Double FW collections, including policy, commitments, runbooks, champions, POURS, cognitive UX, QA, task analysis, ethics, employment, regulatory delivery, Synchronistic Design and ESG. Detailed procedures stay with their owning sources.
+The [programme operating/reporting map](Programme_Operating_and_Reporting_Map.md) connects assessment with programme decisions. The wider crosswalk retains its 15 public baseline collections and adds targeted Phase 1 current public routes, including updated Little Book guidance, Design Thinking, LGIR+S, AAET and constitutional principles. See the [pinned source register](SOURCE_REGISTER.md) and [delivery crosswalk](DOUBLE_FW_DELIVERY_CROSSWALK.md). Detailed procedures stay with their owning sources.
 
 Apply Double FW methods when external recommendations differ, recording the interpretation in the [conflict register](CONFLICT_REGISTER.md). Verify applicable obligations separately; source preference cannot waive law or justify misrepresenting another model.
 
