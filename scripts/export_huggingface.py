@@ -91,6 +91,9 @@ def build(root,output):
         if path=='VALIDATION_AND_ADOPTION.md':return 'validation_and_pending_adoption_limits'
         if path in ('SOURCE_REGISTER.md','EXTERNAL_MODEL_COVERAGE.md','DOUBLE_FW_DELIVERY_CROSSWALK.md'):return 'bounded_source_mapping'
         if path=='AGENTS.md':return 'advisory_agent_guidance_not_runtime_authority'
+        if path=='skills/assessment-management/SKILL.md':return 'proposed_skill_not_runtime_authority'
+        if path.startswith('operating-contract/'):return 'proposed_interoperability_guidance'
+        if path=='integration/README.md':return 'review_only_integration_and_pilot_guidance'
         if path.endswith('RAG_Current_Source_Map.md'):return 'retrieval_index_not_independent_evidence'
         return 'draft_maturity_guidance'
     def row(path,key,title,body,a,b,hierarchy):
@@ -201,10 +204,10 @@ documents = load_dataset("{target}", "documents", split="train")
 - `knowledge_chunks`: {len(chunks)} exact H1/H2 sections of current substantive guidance.
 
 Views overlap: choose deliberately and do not concatenate them as independent examples.
-Blank templates, the source register, change log and retrieval index are document-only
+Blank templates, the source register, change log, retrieval index, portable skill and integration guide are document-only
 so forms and metadata are not fragmented into standalone commands. Historical RAG/source
 copies are excluded from both views. The source map may reference additional authoring
-infrastructure which is not included as training content. External linked material is
+infrastructure which is not included as training content. The public operating contract and assessment workflows are included; evaluator code, synthetic scenario answer keys and machine manifests remain excluded. External linked material is
 not fetched or copied. `train` is a loading convention, not a completed training run,
 benchmark split or measured model performance. No synthetic Q&A is generated.
 

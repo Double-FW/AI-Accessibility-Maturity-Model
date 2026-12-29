@@ -27,7 +27,11 @@
     "CHANGELOG.md",
     "AI-AMM-RAG-and-Prompts/README.md",
     "AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md",
-    "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md"
+    "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md",
+    "operating-contract/README.md",
+    "operating-contract/assessment-workflows.md",
+    "skills/assessment-management/SKILL.md",
+    "integration/README.md"
   ],
   "required_files": [
     "MODEL_SCOPE_AND_AUTHORITY.md",
@@ -54,7 +58,11 @@
     "AI-AMM-RAG-and-Prompts/README.md",
     "AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md",
     "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md",
-    "LICENSE"
+    "LICENSE",
+    "operating-contract/README.md",
+    "operating-contract/assessment-workflows.md",
+    "skills/assessment-management/SKILL.md",
+    "integration/README.md"
   ],
   "document_only_files": [
     "SOURCE_REGISTER.md",
@@ -65,7 +73,9 @@
     "templates/improvement-plan.md",
     "templates/report.md",
     "CHANGELOG.md",
-    "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md"
+    "AI-AMM-RAG-and-Prompts/RAG_Current_Source_Map.md",
+    "skills/assessment-management/SKILL.md",
+    "integration/README.md"
   ],
   "context_files": [
     "MODEL_SCOPE_AND_AUTHORITY.md",

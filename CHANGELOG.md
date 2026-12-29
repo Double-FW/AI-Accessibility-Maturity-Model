@@ -36,3 +36,7 @@ Adds eight workflow skills aligned with A01–A08 and the common case contract; 
 ## Phase 4 — Agentic assessment assurance (29 December 2026)
 
 Adds 16 synthetic development scenarios, offline structured-response checks and independent-review protocol. No live agent performance, operational adoption or practitioner pilot is claimed.
+
+## Phase 5 — Repository integration and final packaging (29 December 2026)
+
+Adds a portable assessment skill, read-only exact resource discovery, source-blob review, integration and pilot gates and explicit public export coverage for the Phase 2–5 public guidance. No assessment scoring, production activation, actual agent trial or independent pilot claimed.

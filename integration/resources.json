@@ -1,0 +1,304 @@
+{
+  "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+  "visibility": "public",
+  "status": "review_only",
+  "default_production_retrieval": "empty",
+  "resources": [
+    {
+      "id": "AMM-C001",
+      "path": "MODEL_SCOPE_AND_AUTHORITY.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": []
+    },
+    {
+      "id": "AMM-C002",
+      "path": "AI AMM.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C003",
+      "path": "ASSESSMENT_CRITERIA.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": []
+    },
+    {
+      "id": "AMM-C004",
+      "path": "ASSESSMENT_RUNBOOK.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C005",
+      "path": "MEASUREMENT_AND_COMPARABLE_EXPERIENCE.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C006",
+      "path": "DOUBLE_FW_DELIVERY_CROSSWALK.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C007",
+      "path": "EXTERNAL_MODEL_COVERAGE.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C008",
+      "path": "CONFLICT_REGISTER.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C009",
+      "path": "SOURCE_REGISTER.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C010",
+      "path": "WORKED_ASSESSMENT_EXAMPLES.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C011",
+      "path": "VALIDATION_AND_ADOPTION.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": []
+    },
+    {
+      "id": "AMM-C012",
+      "path": "Programme_Operating_and_Reporting_Map.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C013",
+      "path": "templates/README.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C014",
+      "path": "templates/assessment-brief.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C015",
+      "path": "templates/evidence-register.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C016",
+      "path": "templates/decision-record.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C017",
+      "path": "templates/improvement-plan.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C018",
+      "path": "templates/report.md",
+      "role": "review_corpus_source",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C019",
+      "path": "README.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C020",
+      "path": "AGENTS.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C021",
+      "path": "CHANGELOG.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C022",
+      "path": "AI-AMM-RAG-and-Prompts/README.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-C023",
+      "path": "AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-REF-01",
+      "path": "operating-contract/README.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-REF-02",
+      "path": "operating-contract/case.schema.json",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-REF-03",
+      "path": "operating-contract/assessment-workflows.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-REF-04",
+      "path": "skills/assessment-management/SKILL.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    },
+    {
+      "id": "AMM-REF-05",
+      "path": "integration/README.md",
+      "role": "direct_reference",
+      "access": "public",
+      "required_context_ids": [
+        "AMM-C001",
+        "AMM-C003",
+        "AMM-C011"
+      ]
+    }
+  ]
+}

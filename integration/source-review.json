@@ -1,0 +1,222 @@
+{
+  "review_date": "2026-12-29",
+  "scope": "Phase 1 public route file blobs compared with main; not a full repository or legal reassessment",
+  "results": [
+    {
+      "repo": "AAET---Agent-assisted-Accessibility-and-Experience-Testing",
+      "path": "AAET_Test_Catalogue.md",
+      "revision": "ccb9d6111cc5303d07df8985d28264b0cccb96e9",
+      "blob": "46c1a42e4f41ade6dff0c2e011165bb52f2b94f1",
+      "current_blob": "46c1a42e4f41ade6dff0c2e011165bb52f2b94f1",
+      "status": "unchanged"
+    },
+    {
+      "repo": "AAET---Agent-assisted-Accessibility-and-Experience-Testing",
+      "path": "README.md",
+      "revision": "ccb9d6111cc5303d07df8985d28264b0cccb96e9",
+      "blob": "0c27c11d2a33635a0c48f8538f9e000a7e07cbff",
+      "current_blob": "0c27c11d2a33635a0c48f8538f9e000a7e07cbff",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Accessibility_Programme_Runbooks",
+      "path": "README.md",
+      "revision": "993b28a522544dbf879cd0a9152e48656f73bcd5",
+      "blob": "939f76355e074962ab4b9e2a02775b52157d5d66",
+      "current_blob": "939f76355e074962ab4b9e2a02775b52157d5d66",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Accessible_Branding_Systems",
+      "path": "README.md",
+      "revision": "1bdebf72b77b1cf132078e3eadfd222fe7f5c45b",
+      "blob": "620aa4153df5df0f4e501be682ab76ec4a5124ee",
+      "current_blob": "620aa4153df5df0f4e501be682ab76ec4a5124ee",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Design_Thinking",
+      "path": "foundations/synchronistic-design/aligning-promise-intention-and-experience.md",
+      "revision": "1a57a54da643eb21931fb84620d084d68a0ef6e5",
+      "blob": "a3bcae8289a62582a63738bbca235f949a49c7b7",
+      "current_blob": "a3bcae8289a62582a63738bbca235f949a49c7b7",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Design_Thinking",
+      "path": "methodology/research-and-co-design/research-planning-and-participation.md",
+      "revision": "1a57a54da643eb21931fb84620d084d68a0ef6e5",
+      "blob": "6584b33ff2c77b3a7f937d53689c622526ab8dd6",
+      "current_blob": "6584b33ff2c77b3a7f937d53689c622526ab8dd6",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Design_Thinking",
+      "path": "outcomes-and-evidence/outcome-framework/service-outcomes.md",
+      "revision": "1a57a54da643eb21931fb84620d084d68a0ef6e5",
+      "blob": "f39b3baf88d91dba5ac29f31be89402eae49f784",
+      "current_blob": "f39b3baf88d91dba5ac29f31be89402eae49f784",
+      "status": "unchanged"
+    },
+    {
+      "repo": "European-Accessibility-Act-EAA-Compliance-Approach",
+      "path": "guides/04-customer-outcomes-and-research.md",
+      "revision": "99f5f9fca42f6b1203ad144402bdb321e20cf548",
+      "blob": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "current_blob": "e6a79ef814d2a70d1419dc4bca4cb034f20d95fb",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Executive-and-Organisational-Commitments",
+      "path": "README.md",
+      "revision": "39596ca42b1f2efc19141c5aaea1d144b2a334cc",
+      "blob": "c0f6709048f46c08ed65bf2c3f8f7cd88b28d572",
+      "current_blob": "c0f6709048f46c08ed65bf2c3f8f7cd88b28d572",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Inclusion-and-Accessibility-Policy",
+      "path": "README.md",
+      "revision": "116713f5e7771b2c8e00b82c2a1e6b89d9eefd14",
+      "blob": "8d406addb77bf983efb81f0e44df62e2b88e307c",
+      "current_blob": "8d406addb77bf983efb81f0e44df62e2b88e307c",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Inclusive_customer_lifecycle_mapping_and_flow",
+      "path": "README.md",
+      "revision": "30608bbd5dc3538880009b65a4111ceebedea3d0",
+      "blob": "eb2e9ca48d94d3783cf4c0f42f59a0748ae812ef",
+      "current_blob": "eb2e9ca48d94d3783cf4c0f42f59a0748ae812ef",
+      "status": "unchanged"
+    },
+    {
+      "repo": "LGIR-S-Agentic-Experience-Principles",
+      "path": "SPECIFICATION.md",
+      "revision": "f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f",
+      "blob": "f41a20350d375b442d7aefe66e738a672821f3d4",
+      "current_blob": "f41a20350d375b442d7aefe66e738a672821f3d4",
+      "status": "unchanged"
+    },
+    {
+      "repo": "LGIR-S-Agentic-Experience-Principles",
+      "path": "docs/evaluation-and-claims.md",
+      "revision": "f439fc6f556c152e56a5c2e8d3c1dc76823f3a8f",
+      "blob": "9d83c81336996cc74381784e712afc5e16c963af",
+      "current_blob": "9d83c81336996cc74381784e712afc5e16c963af",
+      "status": "unchanged"
+    },
+    {
+      "repo": "QA_Accessibility_Testing",
+      "path": "Accessibility_Assurance_Framework_and_Execution_Model.md",
+      "revision": "26ef770bceb2d4058601400051f806972293f000",
+      "blob": "ac21ba61185c04c3a02a6d7f2a9f66d6ef81a5b2",
+      "current_blob": "ac21ba61185c04c3a02a6d7f2a9f66d6ef81a5b2",
+      "status": "unchanged"
+    },
+    {
+      "repo": "QA_Accessibility_Testing",
+      "path": "Accessibility_Test_Led_Delivery_Framework.md",
+      "revision": "26ef770bceb2d4058601400051f806972293f000",
+      "blob": "202bc979cc8facaa611a38bafc10849c8c7e1719",
+      "current_blob": "202bc979cc8facaa611a38bafc10849c8c7e1719",
+      "status": "unchanged"
+    },
+    {
+      "repo": "QA_Accessibility_Testing",
+      "path": "Mobile_Application_and_Website_Test_Library.md",
+      "revision": "26ef770bceb2d4058601400051f806972293f000",
+      "blob": "93e7a64566174ca417fe51d6500c738d59f1f661",
+      "current_blob": "93e7a64566174ca417fe51d6500c738d59f1f661",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Terminology-and-Principles",
+      "path": "governance/MCP_REFERENCE_MODEL.md",
+      "revision": "96e2e202df29292016407e04f8eb9fd211835c29",
+      "blob": "d43b49c561534134a8db775b86585c885e036598",
+      "current_blob": "d43b49c561534134a8db775b86585c885e036598",
+      "status": "unchanged"
+    },
+    {
+      "repo": "Terminology-and-Principles",
+      "path": "governance/PRINCIPLE_REGISTRY.md",
+      "revision": "96e2e202df29292016407e04f8eb9fd211835c29",
+      "blob": "628c530a75d98cc10384bfbcc8eb3b4b66353dee",
+      "current_blob": "628c530a75d98cc10384bfbcc8eb3b4b66353dee",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/A Strategic Approach to Inclusive Customer Experiences.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "431abcf4275641355390b1b9a6f56daaeb38df24",
+      "current_blob": "431abcf4275641355390b1b9a6f56daaeb38df24",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/AI-mediated Accessibility and Agentic Experiences.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "c7524430f952043f1b5f86801f2feb91c4dd301c",
+      "current_blob": "c7524430f952043f1b5f86801f2feb91c4dd301c",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Accessibility Testing, Evaluation and Assurance.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "9c8f47d0946fdeffdf5bb891dae750431a2731f2",
+      "current_blob": "9c8f47d0946fdeffdf5bb891dae750431a2731f2",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Corporate Analysis and Reporting Models for Accessibility and Inclusion.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "62eaa2594844c6e90aa3377c67456283bf842fc3",
+      "current_blob": "62eaa2594844c6e90aa3377c67456283bf842fc3",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Disability Data Measurement and Evidence.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "39b6ecbc2ece7766e100727c7f529342db3c7d6a",
+      "current_blob": "39b6ecbc2ece7766e100727c7f529342db3c7d6a",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Inclusive Research Participation and Co-design.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "5ecc6b4d2f8cb6ce34fee232fcec1a7b21ae8d69",
+      "current_blob": "5ecc6b4d2f8cb6ce34fee232fcec1a7b21ae8d69",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Managing an Accessibility and Inclusion Programme.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "53eae391afd52a4d07a13d956391ec179fe52ef8",
+      "current_blob": "53eae391afd52a4d07a13d956391ec179fe52ef8",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Knowledge Base Documents/Understanding Accessibility Regulation Compliance and Evidence.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "478e97069f2328d086b5a1385f379def79e03048",
+      "current_blob": "478e97069f2328d086b5a1385f379def79e03048",
+      "status": "unchanged"
+    },
+    {
+      "repo": "The-Little-Book-of-Accessibility",
+      "path": "Mobile_Guideline_Index.md",
+      "revision": "ddd9ae21acb100c51124226f0d285f9456dd23ea",
+      "blob": "b3346a1fb4cda1f7c75699bb52125bf5f4b23b32",
+      "current_blob": "b3346a1fb4cda1f7c75699bb52125bf5f4b23b32",
+      "status": "unchanged"
+    }
+  ]
+}
