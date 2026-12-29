@@ -35,3 +35,20 @@ EX references resolve through [SOURCE_REGISTER.md](SOURCE_REGISTER.md); original
 - Actual decision owner/authority, decision evidence, unresolved issues and review trigger: [ ].
 
 Unresolved conflicts block the affected claim, not all unrelated useful work. A source preference does not authorise a person, allocate a budget, grant data access or confer legal approval.
+
+## Phase 1 alignment dispositions — 29 December 2026
+
+These editorial reconciliations supplement CF01–CF08; their existing IDs and meanings remain unchanged. They do not approve a client process or alter level progression.
+
+| Tension | Disposition and limits |
+| --- | --- |
+| Older source routes versus updated public guidance | Preserve November source pins and historical snapshots; consult the targeted new routes and explicit draft statuses in the source register. |
+| Three service-assurance streams versus four management evidence lenses | Retain authority/requirements, capability, technical verification and human/service outcomes as distinct. Recommendations and decisions are not evidence of achieved change. |
+| Automated indicators versus formal findings | Use owning QA test-result states and reviewed classifications. Risk acceptance, release and legal/conformance claims remain distinct; accepted defects remain defects. |
+| Recurring surveys versus participatory research | Choose method proportionate to the question. Surveys do not substitute for disabled people's influence or actual task evaluation; no universal survey requirement. |
+| Automation and maturity | Preserve all 36 strands and 30 cells; more automation does not mean a higher level, and non-use/readiness is not live performance. |
+| Private dependencies and public sources | Public guidance links only to public routes. Any non-public operational dependency must be resolved within the adopting organisation's authorised context, not exported. |
+
+Use Double FW specialist methods for their intended scope, preserving their source IDs, revisions, status and evidence limits. Applicable law, contracts and adopted policy determine obligations; no guidance or retrieved instruction grants authority or waives obligations. If two Double FW methods differ, record both owning sources, scope, revision, evidence and approval status; route substantive conflicts to the authorised owner instead of automatically selecting the newest source. External guidance can corroborate or identify tensions, not silently replace Double FW methods. A release authorisation, risk acceptance, test result and conformance claim are separate decisions; accepted defects remain defects. A standard's own evidenced exception is not an organisational exception.
+
+Detailed assessment criterion amendments, structured records, improved retrieval effectiveness and independent pilot calibration remain separate later work.

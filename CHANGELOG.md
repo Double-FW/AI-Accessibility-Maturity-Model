@@ -18,3 +18,9 @@
 - Add a complete fictional planning-stage assessment and eight challenge cases; distinguish author checks from pending independent calibration, participant review and a real pilot.
 - Update README, AGENTS, programme map and sixteen current prompts. Add a current source map while retaining dated RAG provenance and all four original source copies.
 - Keep the MIT licence and copyright unchanged. No client assessment, legal certification, external endorsement, runtime agent or publication integration is created.
+
+## Phase 1 source alignment — 29 December 2026
+
+- Preserve the November DF/EX source baseline, original model and all 36 criterion strands and 30 cells; add current pinned public specialist routes.
+- Align evidence lenses, findings/decisions, participation, reporting and assessment-to-implementation handoff; keep the six dimensions and five levels, result interpretation and draft pilot status unchanged.
+- Refresh the current source map and review-only RAG snapshot; keep historical source copies and publication boundaries. No live publication, deployment or new criterion validation.
