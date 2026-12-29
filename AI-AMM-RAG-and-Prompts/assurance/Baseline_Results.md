@@ -1,6 +1,6 @@
 # Retrieval baseline — AI-Accessibility-Maturity-Model
 
-Source pin: `484d0886d922caa5ced1b458762538d621758389`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
+Source pin: `c00569a909c64c1feeb07900fa8952c0a588e005`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
 
 V1 development top-five chunk-hit: 27/28 (unchanged required floor: 25/28). V2 uses separate mandatory evidence groups. V1 and v2 use the same questions, not independently sampled evaluations.
 
@@ -33,3 +33,5 @@ Environment: Python 3.12 and PyYAML 6.0.3. Existing repository tests run indepen
 Phase 2: the operating contract and synthetic fixture are direct reference dependencies, not independent retrieval passages. The 147-chunk corpus retains the previous development and challenge metrics exactly.
 
 Phase 3: the assessment skills are a pinned direct dependency; the 147-chunk review index retains the Phase 2 retrieval scores exactly. No skill execution or independent evaluation is claimed.
+
+Phase 4: the synthetic assessment review suite and evaluator are pinned direct dependencies, excluded from retrieval. The 147-chunk review index retains the Phase 3 retrieval scores exactly. These measurements are not agent workflow performance.
