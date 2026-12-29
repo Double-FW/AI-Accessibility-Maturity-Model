@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/AI-Accessibility-Maturity-Model",
-  "source_revision": "5085e649e609b33255693a566f8beac6e8448e02",
+  "source_revision": "a01d6be872c23c796919bc0b539332decc14fa33",
   "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06",
   "parameters": {
     "min_chars": 400,
@@ -16,7 +16,7 @@
   "source_count": 18,
   "char_count": {
     "min": 18,
-    "median": 743,
+    "median": 763,
     "max": 9254
   },
   "chunks_below_min": 28,
@@ -539,10 +539,10 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "8bd097e164ead3ea2974def48cc970f1f2de43dfdb270dfeba9e0fc9be4762a6",
-      "bytes": 708841,
+      "decoded_sha256": "2613e89e34033ae407d27394953bd5dc85508be1bcbd8d69f8e6db4ea4649732",
+      "bytes": 709065,
       "records": 147
     }
   ],
-  "corpus_sha256": "8bd097e164ead3ea2974def48cc970f1f2de43dfdb270dfeba9e0fc9be4762a6"
+  "corpus_sha256": "2613e89e34033ae407d27394953bd5dc85508be1bcbd8d69f8e6db4ea4649732"
 }

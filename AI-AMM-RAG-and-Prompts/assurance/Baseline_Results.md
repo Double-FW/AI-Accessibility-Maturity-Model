@@ -1,16 +1,16 @@
 # Retrieval baseline — AI-Accessibility-Maturity-Model
 
-Source pin: `5085e649e609b33255693a566f8beac6e8448e02`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
+Source pin: `a01d6be872c23c796919bc0b539332decc14fa33`. 18 selected sources, 147 chunks in 1 compressed JSONL shard(s); 6 soft-target oversize chunks retained intact, 2 sources lack YAML frontmatter. See manifest for source-by-source metadata gaps. All remain review-only.
 
-V1 development measured top-five chunk-hit floor: 25/28. V2 uses separate mandatory evidence groups. V1 and v2 use the same questions, not independently sampled evaluations.
+V1 development top-five chunk-hit: 27/28 (unchanged required floor: 25/28). V2 uses separate mandatory evidence groups. V1 and v2 use the same questions, not independently sampled evaluations.
 
 ## Development
 
 | Engine | Any hit@5 | Recall@5 | Complete@5 | MRR@10 | Paired complete@5 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| bm25 | 89.3% | 89.3% | 89.3% | 0.661 | 78.6% |
-| fielded_lexical | 78.6% | 78.6% | 78.6% | 0.635 | 57.1% |
-| lexical_fusion | 85.7% | 85.7% | 85.7% | 0.691 | 71.4% |
+| bm25 | 96.4% | 96.4% | 96.4% | 0.747 | 92.9% |
+| fielded_lexical | 82.1% | 82.1% | 82.1% | 0.661 | 64.3% |
+| lexical_fusion | 89.3% | 89.3% | 89.3% | 0.750 | 78.6% |
 
 28 evidence-bearing and two unavailable cases; explicit answer decisions: zero.
 
@@ -20,11 +20,11 @@ V1 development measured top-five chunk-hit floor: 25/28. V2 uses separate mandat
 | --- | ---: | ---: | ---: | ---: | ---: |
 | bm25 | 50.0% | 37.5% | 25.0% | 0.375 | 25.0% |
 | fielded_lexical | 62.5% | 43.8% | 25.0% | 0.582 | 25.0% |
-| lexical_fusion | 62.5% | 50.0% | 37.5% | 0.572 | 25.0% |
+| lexical_fusion | 62.5% | 50.0% | 37.5% | 0.573 | 25.0% |
 
 8 evidence-bearing and two unavailable cases; explicit answer decisions: zero.
 
-Phase 1 regression note: unchanged v2 development floors are not met for mean reciprocal rank (BM25 0.661310 versus 0.661706; fielded lexical 0.635218 versus 0.652523). Fusion meets all development floors. All three retain or improve complete@5; challenge fusion complete@5 improves from 25% to 37.5%. V1 holdback is 4/8 at top five. Do not lower thresholds or treat these changes as validated retrieval improvements. Review ranking and metadata separately before promoting the refreshed pack.
+Phase 1 remediation: clarify the rationale in CF01 and the full name, acronym and proprietary-instrument limits in EX03. No scoring rules, evaluation questions, retrievers or floors were changed. Against the original development floors (BM25 0.661706, fielded lexical 0.652523, fusion 0.690278), all three MRR values pass; complete@5 also exceeds all three floors. Challenge complete@5 remains 25%, 25% and 37.5%, respectively (original 25% for all). Challenge MRR remains below the pre-Phase 1 baseline for all three; this is a diagnostic, not a gated metric. The public development cases informed the editorial remediation; these results are not an independent generalisation claim. Holdback V1 top-five hit is 4/8. Keep both challenge and holdback limitations visible, and obtain independent evaluation before promoting the review-only pack.
 
 Observed floors are regression diagnostics, not targets or release criteria. The public challenge set is small. Complete evidence scores reflect initial, incomplete judgements; unjudged passages may be relevant. No model inference, answer generation, actual abstention, runtime permissions, conformance or participant outcomes evaluated. Run python eval_v2.py --json /tmp/rag-eval.json for full per-case rankings and slices.
 
