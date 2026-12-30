@@ -13,13 +13,13 @@ source_file_count: 4
 
 # AI Accessibility Maturity Model: RAG reference
 
-This reference contains the complete UTF-8 content of every tracked file in the inspected repository snapshot, including principles, policies, techniques, methods, tests, examples, references and supporting files. No source body has been abridged. Original bytes are also retained under `Sources/`; the coverage register records every blob and byte count. Attribution and rights notices remain part of the source, including any differing file-level notices.
+This reference contains the complete UTF-8 content of every tracked file in the inspected repository snapshot, including principles, policies, techniques, methods, tests, examples, references and supporting files. No source body has been abridged. Original bytes remain available at the [pinned source revision](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/ce09e310767ab9391c404084f1f1db29c97f63e9); the coverage register records every blob and byte count. Attribution and rights notices remain part of the source, including any differing file-level notices.
 
 ## How to use the reference
 
 Attach this file as context with a task prompt, or ingest its source sections into a retrieval system. This file is a knowledge resource; it does not itself implement search, retrieval, enforcement or validation. For a system with a limited context window, retrieve the relevant primary-source sections plus their applicability, evidence limits and governance context. Do not silently truncate long tables, examples or procedures. The activity guide maps common tasks to relevant sources. A source path and original heading, together with the snapshot revision, identify a passage more precisely than a page number.
 
-Source-relative inline Markdown links have been resolved to the pinned GitHub snapshot where recognised; code examples and other source text are retained. Original relative links can also be followed inside the preserved `Sources/` tree. Referenced material outside this repository has not been incorporated or independently checked. A reference or title is not the full content of the linked work.
+Source-relative inline Markdown links have been resolved to the pinned GitHub snapshot where recognised; code examples and other source text are retained. Original relative links can also be followed at the [pinned source revision](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/ce09e310767ab9391c404084f1f1db29c97f63e9). The [complete pre-migration pack](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/92922ac685874374a164e16f9a5f08a2be7660ee/AI-AMM-RAG-and-Prompts) remains available in Git history. Referenced material outside this repository has not been incorporated or independently checked. A reference or title is not the full content of the linked work.
 
 ## Editorial context and evidence boundaries
 

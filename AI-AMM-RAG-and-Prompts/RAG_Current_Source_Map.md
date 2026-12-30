@@ -45,16 +45,16 @@ These local AMM-C IDs are distinct from historical S001–S004, local AMM-D crit
 | AMM-C016 | [templates/decision-record.md](../templates/decision-record.md) | `bb81f9802d15f15dc98d7a162fb83e6701c36bb58025dd5bdd1c79cda125c33b` |
 | AMM-C017 | [templates/improvement-plan.md](../templates/improvement-plan.md) | `3b6eb0e211db6355039cdf2c616e75dfb1c1956524b655f94be6152c60b60f60` |
 | AMM-C018 | [templates/report.md](../templates/report.md) | `10eb4b209b4b69ad2107c9e20d95e7d4132fcc9712ae928d56d573591fa4735a` |
-| AMM-C019 | [README.md](../README.md) | `624a22ee6a8be1f36d78a3e9f615d2bbe444a8b9dfa3d2c95755e018722c0dbf` |
-| AMM-C020 | [AGENTS.md](../AGENTS.md) | `cd59283b82802d25e7d1a3e166c67ab395ba61228d5d28da430c8e3c06c7d39e` |
+| AMM-C019 | [README.md](../README.md) | `9798d3354dc6e2f3960156639634e03e4f9eb577cda95c8fce01269b7e4572ee` |
+| AMM-C020 | [AGENTS.md](../AGENTS.md) | `56fd87ddb770c3282df0f5bef6e3dacb205082eefb0aee6f613069ff9dcf5277` |
 | AMM-C021 | [CHANGELOG.md](../CHANGELOG.md) | `026ab3aed7f1bb86e17c26da5a321a2fa863b240e47d3950c1d32fb73d872372` |
-| AMM-C022 | [AI-AMM-RAG-and-Prompts/README.md](README.md) | `b4ec529c975ebaaa2ec2164c89e57b584aff5fd03034631cb4a40feda8653914` |
+| AMM-C022 | [AI-AMM-RAG-and-Prompts/README.md](README.md) | `7e7013a49ec1e63ee9e959c81f22fce0b3434affa6b3c999e64c03053d97c276` |
 | AMM-C023 | [AI-AMM-RAG-and-Prompts/Programme_Management_Activities_and_Prompts.md](Programme_Management_Activities_and_Prompts.md) | `4c86d06475831d3a16e6763a3e3a18eacd045b72db3b6aec9665db5a873f3e04` |
 | AMM-C024 | [LICENSE](../LICENSE) | `718328364da5d7ba8e2fe2b00e16126f46714ef2d2e9d16b04cf2706d48142f1` |
 
 ## Historical boundary and retrieval checks
 
-The older RAG reference/coverage and four `Sources/` copies remain a dated four-source snapshot. They are not listed as active assessment guidance and must not be ingested alongside current files as independent examples. Preserve their source IDs and revisions when discussing history; do not recursively ingest an index or prior pack.
+The older RAG reference and coverage register document a dated four-source snapshot with original bytes available at the pinned revision. They are not listed as active assessment guidance and must not be ingested alongside current files as independent examples. Preserve their source IDs and revisions when discussing history; do not recursively ingest an index or prior pack.
 
 Retrieve the full criterion decision rules with a cell, the scope/measurement limits with outcome guidance, and the source/coverage limits with an external mapping. Headings and whole table rows are useful retrieval boundaries; do not split away qualifiers or silently truncate compound evidence. File/section/revision citations are pointers, not an assurance that a consuming system actually retrieved the context.
 

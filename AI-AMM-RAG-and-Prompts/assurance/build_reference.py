@@ -15,8 +15,15 @@ def candidates(rev):
 def build(revision):
     rev=git('rev-parse','--verify',revision+'^{commit}').decode().strip()
     approved={s['path'] for s in CONFIG['sources']} | set(CONFIG['reviewed_exclusions'])
-    if candidates(rev)!=approved:
-        raise ValueError('Source eligibility changed; review source_selection.json: '+str(sorted(candidates(rev)^approved)))
+    actual=candidates(rev)
+    # Only these previously reviewed, archived copies may be absent. Keeping
+    # their reviewed exclusions allows exact verification of the pinned corpus.
+    retired=set(CONFIG.get('retired_reviewed_exclusions', []))
+    if not retired <= set(CONFIG['reviewed_exclusions']):
+        raise ValueError('Retired paths must have been reviewed exclusions')
+    unexpected=(actual-approved) | ((approved-actual)-retired)
+    if unexpected:
+        raise ValueError('Source eligibility changed; review source_selection.json: '+str(sorted(unexpected)))
     entries=[dict(s,git_blob=blob(rev,s['path'])) for s in CONFIG['sources']]
     return {'schema_version':CONFIG['schema_version'],'source_repository':CONFIG['repository'],'source_revision':rev,'source_count':len(entries),'selection':CONFIG['selection'],'sources':entries,'dependency_blobs':{p:blob(rev,p) for p in CONFIG['dependencies']},'repository_licence_blob':blob(rev,'LICENSE')}
 def freshness(revision):

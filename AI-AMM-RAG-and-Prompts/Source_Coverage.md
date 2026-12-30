@@ -7,7 +7,7 @@ Snapshot commit: `ce09e310767ab9391c404084f1f1db29c97f63e9`
 Retrieved: 8 November 2026  
 Coverage: **4/4 tracked files; 32,209 original UTF-8 bytes retained.**
 
-Every file in the recursive repository inventory was fetched by its blob SHA. Every preserved source was checked against the inventory byte count and Git blob hash. Source bodies are complete; the RAG adds navigation and provenance and resolves recognised inline source links. All source files are also included separately without content edits. No branches, issues, pull requests, history, submodules or external linked materials are claimed as part of this snapshot. The inventory reported no truncation and contained only regular text-file blobs and directories.
+Every file in the recursive repository inventory was fetched by its blob SHA. Every preserved source was checked against the inventory byte count and Git blob hash. Source bodies are complete; the RAG adds navigation and provenance and resolves recognised inline source links. All original source files are available at the [pinned source revision](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/ce09e310767ab9391c404084f1f1db29c97f63e9); the [complete pre-migration pack](https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/92922ac685874374a164e16f9a5f08a2be7660ee/AI-AMM-RAG-and-Prompts) preserves the previous directory layout. No branches, issues, pull requests, history, submodules or external linked materials are claimed as part of this snapshot. The inventory reported no truncation and contained only regular text-file blobs and directories.
 
 | Source ID | File at pinned revision | Role | Original bytes | Blob SHA |
 | --- | --- | --- | ---: | --- |
