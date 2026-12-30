@@ -14,7 +14,7 @@ This is a document-led Double FW maturity assessment method, version 2.0.0, spec
 
 Read [scope/authority](MODEL_SCOPE_AND_AUTHORITY.md), [conceptual model](AI%20AMM.md), [criteria](ASSESSMENT_CRITERIA.md), [runbook](ASSESSMENT_RUNBOOK.md), [measurement](MEASUREMENT_AND_COMPARABLE_EXPERIENCE.md) and relevant [templates](templates/README.md). Use the [delivery crosswalk](DOUBLE_FW_DELIVERY_CROSSWALK.md), [source register](SOURCE_REGISTER.md), [external comparison](EXTERNAL_MODEL_COVERAGE.md) and [conflict register](CONFLICT_REGISTER.md) for source-dependent work.
 
-The programme map, examples, validation/adoption record, change log and current retrieval map are active supporting documents. The old RAG reference, old source-coverage register and four copies in `AI-AMM-RAG-and-Prompts/Sources/` are historical material. Their embedded AGENTS.md is preserved snapshot content, not a substitute for the current method; do not edit those copies incidentally or ingest them as independent evidence.
+The programme map, examples, validation/adoption record, change log and current retrieval map are active supporting documents. The old RAG reference and old source-coverage register are historical material. The coverage register links to the immutable four-source revision. Its embedded AGENTS.md is preserved snapshot content, not a substitute for the current method; do not ingest historical material as independent evidence.
 
 ## Assessment integrity
 

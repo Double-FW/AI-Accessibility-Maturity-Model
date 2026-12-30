@@ -33,7 +33,7 @@ The workflow also runs on **Mondays at 07:37 UTC**. GitHub schedules can be dela
 ## 3. Export scope and interpretation
 
 - The explicit allow-list contains the 28 current assessment and integration Markdown documents; all are required with LICENSE.
-- Old `RAG_Reference.md`, `Source_Coverage.md` and `Sources/` copies are excluded from both views. Do not add them to the list to silence a warning.
+- Old `RAG_Reference.md`, `Source_Coverage.md` and the former `Sources/` copy paths are excluded from both views. Do not add them to the list to silence a warning.
 - Templates, source register, change log, retrieval index, portable skill and integration guide are complete-document only. The operating contract and assessment workflows are substantive guidance. Assurance scenarios, gold expectations, code and machine manifests are excluded. Substantive guidance also produces exact H1/H2 sections, preserving table context and fenced examples.
 - Rows carry exact scope and decision-rule context, source path/commit/lines/hashes, draft status and fictional/template labels. Repeated context and overlapping dataset views are not independent evidence.
 - No external linked material, repository code, workflow, setup instructions, credentials, raw operational evidence or generated Q&A is exported.

@@ -54,7 +54,7 @@ These local AMM-C IDs are distinct from historical S001–S004, local AMM-D crit
 
 ## Historical boundary and retrieval checks
 
-The older RAG reference/coverage and four `Sources/` copies remain a dated four-source snapshot. They are not listed as active assessment guidance and must not be ingested alongside current files as independent examples. Preserve their source IDs and revisions when discussing history; do not recursively ingest an index or prior pack.
+The older RAG reference and coverage register document a dated four-source snapshot with original bytes available at the pinned revision. They are not listed as active assessment guidance and must not be ingested alongside current files as independent examples. Preserve their source IDs and revisions when discussing history; do not recursively ingest an index or prior pack.
 
 Retrieve the full criterion decision rules with a cell, the scope/measurement limits with outcome guidance, and the source/coverage limits with an external mapping. Headings and whole table rows are useful retrieval boundaries; do not split away qualifiers or silently truncate compound evidence. File/section/revision citations are pointers, not an assurance that a consuming system actually retrieved the context.
 
